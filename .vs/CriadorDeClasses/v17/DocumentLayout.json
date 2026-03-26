@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|c:\\users\\korio\\downloads\\criadordeclasses\\criadordeclasses\\criadordeclassesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|solutionrelative:criadordeclasses\\criadordeclassesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|C:\\Users\\korio\\Downloads\\CriadorDeClasses\\criadordeclasses\\criadordeclasses1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|solutionrelative:criadordeclasses\\criadordeclasses1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|C:\\Users\\korio\\Downloads\\CriadorDeClasses\\criadordeclasses\\criadordeclassesihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|solutionrelative:criadordeclasses\\criadordeclassesihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|C:\\Users\\korio\\Downloads\\CriadorDeClasses\\criadordeclasses\\criadordeclassesihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|solutionrelative:criadordeclasses\\criadordeclassesihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|C:\\Users\\korio\\Downloads\\CriadorDeClasses\\criadordeclasses\\erro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CE399D-23B6-4643-B1DC-C24325C014A7}|CriadorDeClasses\\CriadorDeClasses.csproj|solutionrelative:criadordeclasses\\erro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CriadorDeClassesBLL.cs",
+              "DocumentMoniker": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesBLL.cs",
+              "RelativeDocumentMoniker": "CriadorDeClasses\\CriadorDeClassesBLL.cs",
+              "ToolTip": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesBLL.cs",
+              "RelativeToolTip": "CriadorDeClasses\\CriadorDeClassesBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:47:12.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Erro.cs",
+              "DocumentMoniker": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\Erro.cs",
+              "RelativeDocumentMoniker": "CriadorDeClasses\\Erro.cs",
+              "ToolTip": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\Erro.cs",
+              "RelativeToolTip": "CriadorDeClasses\\Erro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:59:57.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CriadorDeClasses1.cs",
+              "DocumentMoniker": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClasses1.cs",
+              "RelativeDocumentMoniker": "CriadorDeClasses\\CriadorDeClasses1.cs",
+              "ToolTip": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClasses1.cs",
+              "RelativeToolTip": "CriadorDeClasses\\CriadorDeClasses1.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswEkAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:41:29.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CriadorDeClassesIHM.cs",
+              "DocumentMoniker": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "RelativeDocumentMoniker": "CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "ToolTip": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "RelativeToolTip": "CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowD4AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:31:25.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriadorDeClassesIHM.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "RelativeDocumentMoniker": "CriadorDeClasses\\CriadorDeClassesIHM.cs",
+              "ToolTip": "C:\\Users\\korio\\Downloads\\CriadorDeClasses\\CriadorDeClasses\\CriadorDeClassesIHM.cs [Design]",
+              "RelativeToolTip": "CriadorDeClasses\\CriadorDeClassesIHM.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:41:26.804Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

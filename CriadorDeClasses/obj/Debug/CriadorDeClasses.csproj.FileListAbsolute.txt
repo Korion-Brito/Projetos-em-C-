@@ -1,0 +1,11 @@
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\bin\Debug\CriadorDeClasses.exe.config
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\bin\Debug\CriadorDeClasses.exe
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\bin\Debug\CriadorDeClasses.pdb
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.csproj.AssemblyReference.cache
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.CriadorDeClassesIHM.resources
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.Properties.Resources.resources
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.csproj.GenerateResource.cache
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.csproj.CoreCompileInputs.cache
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.exe
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.pdb
+C:\Users\korio\Downloads\CriadorDeClasses\CriadorDeClasses\obj\Debug\CriadorDeClasses.exe.config
